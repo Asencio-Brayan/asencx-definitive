@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://asencx.com";
 const siteName = "AsencX";
 const title = "AsencX | Software empresarial para ventas, reservas e inventario";
 const description =
