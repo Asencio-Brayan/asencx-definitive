@@ -78,9 +78,10 @@ export default function Hero() {
               transition={{ delay: 0.08 }}
               className="mt-5 text-4xl font-bold tracking-tight text-text md:text-5xl"
             >
-              Ordena tu operación y{" "}
-              <span className="text-brand">aumenta tus ventas</span> con sistemas
-              hechos a tu medida.
+              Deja de trabajar en caos y{" "}
+              <span className="text-brand">haz crecer tus ventas</span> con un sistema
+              a medida para tu negocio.
+
             </motion.h1>
 
             <motion.p
@@ -90,12 +91,12 @@ export default function Hero() {
               transition={{ delay: 0.16 }}
               className="mt-4 text-base leading-relaxed text-muted md:text-lg"
             >
-              En AsencX implementamos soluciones para{" "}
+              En AsencX implementamos sistemas para{" "}
               <span className="font-semibold text-text">
-                ventas, reservas, inventario y gestión
+              ventas, reservas, inventario y gestión
               </span>
-              , para que tomes decisiones con datos y controles tu negocio sin
-              caos.
+              . Todo en un solo lugar, simple de usar y diseñado según cómo funciona tu negocio en LATAM.
+
             </motion.p>
 
             <motion.div
